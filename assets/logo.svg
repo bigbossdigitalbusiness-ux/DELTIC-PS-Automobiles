@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 56" fill="none" role="img" aria-label="DELTIC PS Automobiles Logo">
+  <defs>
+    <linearGradient id="evGrad" x1="0" y1="0" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="boltGrad" x1="20" y1="12" x2="38" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#D1FAE5"/>
+    </linearGradient>
+  </defs>
+  <!-- Emblem: Stylized Deltic Triangle/D Shield with EV Bolt -->
+  <rect x="2" y="4" width="48" height="48" rx="14" fill="url(#evGrad)"/>
+  <path d="M16 14H27C34.1797 14 40 19.8203 40 27V29C40 36.1797 34.1797 42 27 42H16V14Z" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M27.5 19L22 28.5H27L24.5 37L32 26.5H26.5L27.5 19Z" fill="url(#boltGrad)"/>
+  <!-- Brand Wordmark -->
+  <text x="62" y="27" font-family="'Outfit', 'Plus Jakarta Sans', system-ui, sans-serif" font-weight="800" font-size="21" letter-spacing="0.8" fill="#0F172A">DELTIC</text>
+  <text x="145" y="27" font-family="'Outfit', 'Plus Jakarta Sans', system-ui, sans-serif" font-weight="700" font-size="14" letter-spacing="0.4" fill="#059669">PS AUTOMOBILES</text>
+  <text x="62" y="44" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-weight="600" font-size="10.5" letter-spacing="1.4" fill="#64748B">AUTHORISED EV DEALER • BIRATI</text>
+</svg>

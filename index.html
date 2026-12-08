@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DELTIC PS Automobiles | Authorised Deltic EV Scooter Dealer in Birati, Kolkata</title>
+  <meta name="description" content="DELTIC PS Automobiles — Authorised Deltic Electric Scooter Sales & Service in Birati, North Dumdum, West Bengal. 5.0★ rated EV two-wheeler showroom. Call 089817 25058." />
+  <meta name="theme-color" content="#059669" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Top Announcement Strip -->
+  <div class="top-strip">
+    <div class="container top-strip-inner">
+      <span class="strip-badge">⚡ Go Green • Authorised Deltic EV Dealer</span>
+      <span class="strip-info">Open Daily: 9:00 AM – 7:00 PM | Birati, North Dumdum</span>
+      <a href="tel:+918981725058" class="strip-phone">📞 089817 25058</a>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="DELTIC PS Automobiles Home">
+        <img src="assets/logo.svg" alt="DELTIC PS Automobiles Logo" width="230" height="46" />
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#models" class="nav-link">EV Scooters</a>
+        <a href="#why-ev" class="nav-link">Why Deltic</a>
+        <a href="#savings" class="nav-link">EMI &amp; Savings</a>
+        <a href="#gallery" class="nav-link">Showroom</a>
+        <a href="#reviews" class="nav-link">Reviews</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+918981725058" class="btn btn-outline btn-sm hide-mobile">
+          <span>Call Showroom</span>
+        </a>
+        <button type="button" class="btn btn-primary btn-sm open-test-ride-btn">
+          Book Test Ride
+        </button>
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-Out Navigation Drawer -->
+  <div class="mobile-drawer-backdrop" id="mobileDrawerBackdrop" hidden></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation" hidden>
+    <div class="mobile-drawer-header">
+      <img src="assets/logo.svg" alt="DELTIC PS Automobiles" width="190" height="38" />
+      <button type="button" class="drawer-close-btn" id="drawerCloseBtn" aria-label="Close menu">&times;</button>
+    </div>
+    <nav class="mobile-drawer-nav">
+      <a href="#models" class="drawer-link">EV Scooters</a>
+      <a href="#why-ev" class="drawer-link">Why Choose Deltic</a>
+      <a href="#savings" class="drawer-link">EMI &amp; Savings Calculator</a>
+      <a href="#gallery" class="drawer-link">Showroom &amp; Deliveries</a>
+      <a href="#reviews" class="drawer-link">5.0★ Customer Reviews</a>
+      <a href="#service" class="drawer-link">EV Service &amp; FAQ</a>
+      <a href="#contact" class="drawer-link">Location &amp; Contact</a>
+    </nav>
+    <div class="mobile-drawer-footer">
+      <button type="button" class="btn btn-primary btn-full open-test-ride-btn">Book Free Test Ride</button>
+      <a href="tel:+918981725058" class="btn btn-outline btn-full">📞 Call 089817 25058</a>
+      <p class="drawer-hours">Open Mon–Sun: 9:00 AM – 7:00 PM</p>
+    </div>
+  </aside>
+
+  <main id="top">
+    <!-- HERO SECTION: Mobile-First 100% Width 3-Image Slider with ZERO text overlaid on the slider -->
+    <section class="hero-section" aria-label="Showroom Showcase">
+      <!-- 100% Full-Width 3-Image Hero Slider (Strictly NO text on the slider images) -->
+      <div class="hero-slider" id="heroSlider" role="region" aria-roledescription="carousel" aria-label="DELTIC PS Automobiles Showroom Gallery">
+        <div class="hero-slider-track" id="heroSliderTrack">
+          <div class="hero-slide">
+            <img src="assets/images/hero-1-showroom-wide.jpg" alt="DELTIC PS Automobiles two-floor EV scooter showroom interior in Birati" loading="eager" />
+          </div>
+          <div class="hero-slide">
+            <img src="assets/images/hero-2-storefront-evening.jpg" alt="DELTIC PS Automobiles illuminated evening storefront in North Dumdum" loading="eager" />
+          </div>
+          <div class="hero-slide">
+            <img src="assets/images/hero-3-scooter-lineup.jpg" alt="Deltic electric scooters lined up inside PS Automobiles showroom" loading="eager" />
+          </div>
+        </div>
+
+        <button type="button" class="slider-arrow slider-prev" id="heroPrevBtn" aria-label="Previous slide">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <button type="button" class="slider-arrow slider-next" id="heroNextBtn" aria-label="Next slide">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+
+        <div class="slider-dots" id="heroSliderDots" role="tablist" aria-label="Choose slide">
+          <button type="button" class="slider-dot active" data-slide="0" aria-label="Slide 1" aria-selected="true"></button>
+          <button type="button" class="slider-dot" data-slide="1" aria-label="Slide 2" aria-selected="false"></button>
+          <button type="button" class="slider-dot" data-slide="2" aria-label="Slide 3" aria-selected="false"></button>
+        </div>
+      </div>
+
+      <div class="container hero-container">
+        <!-- Hero Content Block placed cleanly BELOW the image slider -->
+        <div class="hero-intro reveal-up">
+          <div class="hero-intro-main">
+            <div class="hero-pill-row">
+              <span class="pill pill-emerald">Authorised Dealer • A Unit of Delta Auto Corp</span>
+              <span class="pill pill-gold">★ 5.0 (95 Google Reviews)</span>
+            </div>
+            <h1 class="hero-title">
+              Ride Smart. Ride Electric with <span class="text-gradient">DELTIC PS Automobiles</span>
+            </h1>
+            <p class="hero-subtitle">
+              Your trusted EV Two-Wheeler Sales &amp; Service destination on Madhusudan Banerjee Road, Birati. Explore stylish, high-range Deltic electric scooters built for Indian roads at just ₹0.15/km.
+            </p>
+            <div class="hero-cta-group">
+              <a href="#models" class="btn btn-primary btn-lg">Explore EV Scooters</a>
+              <button type="button" class="btn btn-dark btn-lg open-test-ride-btn">Book Free Test Ride</button>
+              <a href="tel:+918981725058" class="btn btn-outline btn-lg">📞 089817 25058</a>
+            </div>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-card">
+              <span class="metric-value">₹0.15<small>/km</small></span>
+              <span class="metric-label">Ultra-Low Running Cost</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-value">5.0 ★</span>
+              <span class="metric-label">95 Verified Reviews</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-value">9AM–7PM</span>
+              <span class="metric-label">Open All 7 Days</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE EV & DELTIC PS AUTOMOBILES -->
+    <section class="section section-light" id="why-ev">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-eyebrow">Why Choose Us</span>
+          <h2 class="section-title">Kolkata’s Trusted Authorised Deltic EV Showroom</h2>
+          <p class="section-desc">
+            From zero-emission daily commutes to dedicated after-sales service and genuine spare parts, PS Automobiles makes switching to electric effortless.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal-up">
+            <div class="feature-icon icon-emerald">⚡</div>
+            <h3>Save up to ₹3,500/Month</h3>
+            <p>Say goodbye to ₹105+ petrol prices. Charge your Deltic scooter at home with a standard 3-pin socket for pennies per ride.</p>
+          </article>
+
+          <article class="feature-card reveal-up">
+            <div class="feature-icon icon-blue">🛡️</div>
+            <h3>Authorised Sales &amp; Service</h3>
+            <p>Official Delta Auto Corp dealership with trained EV technicians, genuine Deltic parts, and fast warranty support under one roof.</p>
+          </article>
+
+          <article class="feature-card reveal-up">
+            <div class="feature-icon icon-amber">💳</div>
+            <h3>Easy EMI &amp; Quick Delivery</h3>
+            <p>Flexible down-payment plans, instant finance approval, and same-day showroom delivery with ceremonial key handover.</p>
+          </article>
+
+          <article class="feature-card reveal-up">
+            <div class="feature-icon icon-teal">🌿</div>
+            <h3>Built for Indian Roads</h3>
+            <p>High ground clearance, waterproof IP67 battery options, reverse gear, anti-theft alarm, and sturdy telescopic suspension.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EV SCOOTER LINEUP -->
+    <section class="section" id="models">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-eyebrow">Our EV Lineup</span>
+          <h2 class="section-title">Explore Deltic Electric Scooters</h2>
+          <p class="section-desc">
+            Real showroom models available at DELTIC PS Automobiles, Birati. Filter by riding style and compare specs.
+          </p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="filter-bar reveal-up" role="tablist" aria-label="Filter EV Scooters">
+          <button type="button" class="filter-btn active" data-filter="all">All Models</button>
+          <button type="button" class="filter-btn" data-filter="city">City Commute</button>
+          <button type="button" class="filter-btn" data-filter="long-range">Long Range</button>
+          <button type="button" class="filter-btn" data-filter="stylish">Stylish &amp; Youth</button>
+        </div>
+
+        <!-- Models Grid -->
+        <div class="models-grid" id="modelsGrid">
+          <!-- Model 1 -->
+          <article class="model-card reveal-up" data-category="long-range stylish">
+            <div class="model-img-wrap">
+              <img src="assets/images/scooter-red-zgs.jpg" alt="Deltic ZGS Red Electric Scooter at DELTIC PS Automobiles" loading="lazy" />
+              <span class="model-tag tag-popular">Best Seller</span>
+            </div>
+            <div class="model-body">
+              <div class="model-head">
+                <h3>Deltic ZGS (Crimson Red)</h3>
+                <span class="model-type">High-Utility EV</span>
+              </div>
+              <p class="model-summary">Bold aerodynamic design with spacious floorboard, digital cluster, and effortless daily range.</p>
+              <div class="model-specs-row">
+                <div class="spec-chip"><strong>70–95 km</strong><span>Range/Charge</span></div>
+                <div class="spec-chip"><strong>45 km/h</strong><span>Top Speed</span></div>
+                <div class="spec-chip"><strong>4–5 hrs</strong><span>Charge Time</span></div>
+              </div>
+              <div class="model-actions">
+                <button type="button" class="btn btn-outline btn-sm view-specs-btn" data-model="zgs-red">View Specs</button>
+                <button type="button" class="btn btn-primary btn-sm book-model-btn" data-model-name="Deltic ZGS (Crimson Red)">Book Test Ride</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Model 2 -->
+          <article class="model-card reveal-up" data-category="city long-range">
+            <div class="model-img-wrap">
+              <img src="assets/images/scooter-silver-zgs.jpg" alt="Deltic ZGS Silver Electric Scooter inside showroom" loading="lazy" />
+              <span class="model-tag tag-green">Family Favourite</span>
+            </div>
+            <div class="model-body">
+              <div class="model-head">
+                <h3>Deltic ZGS (Metallic Silver)</h3>
+                <span class="model-type">Family Commuter</span>
+              </div>
+              <p class="model-summary">Smooth, silent ride with wide comfortable seating, USB charging port, and anti-theft lock.</p>
+              <div class="model-specs-row">
+                <div class="spec-chip"><strong>75–100 km</strong><span>Range/Charge</span></div>
+                <div class="spec-chip"><strong>45 km/h</strong><span>Top Speed</span></div>
+                <div class="spec-chip"><strong>Li-Ion / VRLA</strong><span>Battery</span></div>
+              </div>
+              <div class="model-actions">
+                <button type="button" class="btn btn-outline btn-sm view-specs-btn" data-model="zgs-silver">View Specs</button>
+                <button type="button" class="btn btn-primary btn-sm book-model-btn" data-model-name="Deltic ZGS (Metallic Silver)">Book Test Ride</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Model 3 -->
+          <article class="model-card reveal-up" data-category="stylish long-range">
+            <div class="model-img-wrap">
+              <img src="assets/images/scooter-yellow-legion.jpg" alt="Deltic Legion Yellow Electric Scooter delivery" loading="lazy" />
+              <span class="model-tag tag-amber">Head Turner</span>
+            </div>
+            <div class="model-body">
+              <div class="model-head">
+                <h3>Deltic Legion (Solar Yellow)</h3>
+                <span class="model-type">Sporty Urban EV</span>
+              </div>
+              <p class="model-summary">Vibrant dual-tone styling, bright LED projector headlamp, disc brake &amp; reverse assist mode.</p>
+              <div class="model-specs-row">
+                <div class="spec-chip"><strong>85–110 km</strong><span>Range/Charge</span></div>
+                <div class="spec-chip"><strong>50+ km/h</strong><span>Top Speed</span></div>
+                <div class="spec-chip"><strong>4 hrs</strong><span>Fast Charge</span></div>
+              </div>
+              <div class="model-actions">
+                <button type="button" class="btn btn-outline btn-sm view-specs-btn" data-model="legion-yellow">View Specs</button>
+                <button type="button" class="btn btn-primary btn-sm book-model-btn" data-model-name="Deltic Legion (Solar Yellow)">Book Test Ride</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Model 4 -->
+          <article class="model-card reveal-up" data-category="city stylish">
+            <div class="model-img-wrap">
+              <img src="assets/images/scooter-red-closeup.jpg" alt="Deltic Drixx Red Electric Scooter close up" loading="lazy" />
+              <span class="model-tag tag-green">No License Option</span>
+            </div>
+            <div class="model-body">
+              <div class="model-head">
+                <h3>Deltic Drixx (Ruby Red)</h3>
+                <span class="model-type">Smart City Ride</span>
+              </div>
+              <p class="model-summary">Lightweight, nimble handling through Kolkata traffic with keyless start and smart regenerative braking.</p>
+              <div class="model-specs-row">
+                <div class="spec-chip"><strong>65–85 km</strong><span>Range/Charge</span></div>
+                <div class="spec-chip"><strong>25 km/h</strong><span>City Mode</span></div>
+                <div class="spec-chip"><strong>0 Docs</strong><span>No Reg. Needed</span></div>
+              </div>
+              <div class="model-actions">
+                <button type="button" class="btn btn-outline btn-sm view-specs-btn" data-model="drixx-red">View Specs</button>
+                <button type="button" class="btn btn-primary btn-sm book-model-btn" data-model-name="Deltic Drixx (Ruby Red)">Book Test Ride</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Model 5 -->
+          <article class="model-card reveal-up" data-category="city">
+            <div class="model-img-wrap">
+              <img src="assets/images/scooter-silver-outside.jpg" alt="Deltic Star Grey Electric Scooter outside Birati showroom" loading="lazy" />
+              <span class="model-tag tag-popular">Value Choice</span>
+            </div>
+            <div class="model-body">
+              <div class="model-head">
+                <h3>Deltic Star (Graphite Grey)</h3>
+                <span class="model-type">Everyday Commuter</span>
+              </div>
+              <p class="model-summary">Economical, durable, and low-maintenance electric scooter ideal for students, office-goers &amp; seniors.</p>
+              <div class="model-specs-row">
+                <div class="spec-chip"><strong>60–80 km</strong><span>Range/Charge</span></div>
+                <div class="spec-chip"><strong>25 km/h</strong><span>City Speed</span></div>
+                <div class="spec-chip"><strong>3-Pin</strong><span>Home Charge</span></div>
+              </div>
+              <div class="model-actions">
+                <button type="button" class="btn btn-outline btn-sm view-specs-btn" data-model="star-grey">View Specs</button>
+                <button type="button" class="btn btn-primary btn-sm book-model-btn" data-model-name="Deltic Star (Graphite Grey)">Book Test Ride</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE SAVINGS & EMI CALCULATOR -->
+    <section class="section section-dark" id="savings">
+      <div class="container">
+        <div class="calculator-layout">
+          <div class="calc-info reveal-up">
+            <span class="section-eyebrow eyebrow-light">Smart Savings Calculator</span>
+            <h2 class="section-title text-white">See How Much You Save vs. Petrol</h2>
+            <p class="calc-desc">
+              Adjust your daily riding distance and down payment to calculate your monthly fuel savings and estimated EMI at DELTIC PS Automobiles.
+            </p>
+
+            <div class="calc-controls">
+              <div class="slider-control">
+                <div class="control-label">
+                  <label for="dailyKmRange">Daily Commute Distance</label>
+                  <strong id="dailyKmValue">35 km/day</strong>
+                </div>
+                <input type="range" id="dailyKmRange" min="10" max="100" step="5" value="35" />
+                <div class="range-scale"><span>10 km</span><span>50 km</span><span>100 km</span></div>
+              </div>
+
+              <div class="slider-control">
+                <div class="control-label">
+                  <label for="downPaymentRange">Down Payment (₹)</label>
+                  <strong id="downPaymentValue">₹15,000</strong>
+                </div>
+                <input type="range" id="downPaymentRange" min="5000" max="50000" step="2500" value="15000" />
+                <div class="range-scale"><span>₹5,000</span><span>₹25,000</span><span>₹50,000</span></div>
+              </div>
+
+              <div class="slider-control">
+                <div class="control-label">
+                  <label for="tenureSelect">Loan Tenure</label>
+                  <strong id="tenureValue">24 Months</strong>
+                </div>
+                <select id="tenureSelect" class="calc-select">
+                  <option value="12">12 Months</option>
+                  <option value="18">18 Months</option>
+                  <option value="24" selected>24 Months</option>
+                  <option value="36">36 Months</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-results-card reveal-up">
+            <div class="result-highlight">
+              <span>Estimated Yearly Fuel Savings</span>
+              <strong id="yearlySavingsOutput">₹28,980</strong>
+              <small>Based on ₹105/L petrol (45 km/L) vs ₹0.15/km EV electricity cost</small>
+            </div>
+
+            <div class="result-grid">
+              <div class="result-box">
+                <span>Monthly Savings</span>
+                <strong id="monthlySavingsOutput">₹2,415</strong>
+              </div>
+              <div class="result-box">
+                <span>Estimated Monthly EMI*</span>
+                <strong id="emiOutput">₹2,990</strong>
+              </div>
+            </div>
+
+            <div class="comparison-bars">
+              <div class="bar-row">
+                <div class="bar-label"><span>Petrol Monthly Cost</span><strong id="petrolCostLabel">₹2,573</strong></div>
+                <div class="bar-track"><div class="bar-fill bar-petrol" id="petrolBar" style="width: 100%"></div></div>
+              </div>
+              <div class="bar-row">
+                <div class="bar-label"><span>Deltic EV Monthly Cost</span><strong id="evCostLabel">₹158</strong></div>
+                <div class="bar-track"><div class="bar-fill bar-ev" id="evBar" style="width: 8%"></div></div>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn-primary btn-full open-test-ride-btn">
+              Get Exact Finance Quote at Showroom
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHOWROOM & CUSTOMER DELIVERIES GALLERY -->
+    <section class="section section-light" id="gallery">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-eyebrow">Real Showroom Moments</span>
+          <h2 class="section-title">Inside DELTIC PS Automobiles, Birati</h2>
+          <p class="section-desc">
+            Click any photo to view full size — from our two-floor EV showroom to happy customer key handovers.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <button type="button" class="gallery-item reveal-up" data-full="assets/images/storefront-day.jpg" data-caption="DELTIC PS Automobiles Authorised Showroom — Madhusudan Banerjee Rd, Birati">
+            <img src="assets/images/storefront-day.jpg" alt="DELTIC PS Automobiles daytime storefront in Birati" loading="lazy" />
+            <span class="gallery-caption">Birati Showroom Exterior</span>
+          </button>
+
+          <button type="button" class="gallery-item reveal-up" data-full="assets/images/showroom-reception.jpg" data-caption="Customer Reception & EV Display Area">
+            <img src="assets/images/showroom-reception.jpg" alt="Showroom reception desk with illuminated Deltic logo" loading="lazy" />
+            <span class="gallery-caption">Showroom Reception</span>
+          </button>
+
+          <button type="button" class="gallery-item reveal-up" data-full="assets/images/delivery-handover-1.jpg" data-caption="Happy Customer Key Handover Ceremony">
+            <img src="assets/images/delivery-handover-1.jpg" alt="Customer receiving EV scooter keys at DELTIC PS Automobiles" loading="lazy" />
+            <span class="gallery-caption">Happy EV Delivery</span>
+          </button>
+
+          <button type="button" class="gallery-item reveal-up" data-full="assets/images/delivery-handover-2.jpg" data-caption="Celebrating Another Zero-Emission Ride in North Dumdum">
+            <img src="assets/images/delivery-handover-2.jpg" alt="Customer key handover in front of illuminated Deltic wall" loading="lazy" />
+            <span class="gallery-caption">Key Handover Moment</span>
+          </button>
+
+          <button type="button" class="gallery-item reveal-up" data-full="assets/images/hero-1-showroom-wide.jpg" data-caption="Wide Two-Floor EV Scooter Lineup">
+            <img src="assets/images/hero-1-showroom-wide.jpg" alt="Two-floor showroom interior with Deltic scooters" loading="lazy" />
+            <span class="gallery-caption">Two-Floor EV Display</span>
+          </button>
+
+          <button type="button" class="gallery-item reveal-up" data-full="assets/images/hero-2-storefront-evening.jpg" data-caption="Illuminated Evening View — Open Till 7:00 PM Daily">
+            <img src="assets/images/hero-2-storefront-evening.jpg" alt="Evening lit storefront of DELTIC PS Automobiles" loading="lazy" />
+            <span class="gallery-caption">Evening Showroom View</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CUSTOMER REVIEWS -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="reviews-banner reveal-up">
+          <div class="rating-summary">
+            <div class="rating-score">5.0<span>/5</span></div>
+            <div>
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p>Based on <strong>95 Google Reviews</strong> for DELTIC PS Automobiles</p>
+            </div>
+          </div>
+          <a href="https://maps.app.goo.gl/y8a2jU91aHjWd6gR8" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            View All Reviews on Google Maps ↗
+          </a>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal-up">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">“Bought my Deltic ZGS from PS Automobiles Birati. The staff explained battery care and EMI options very clearly, and delivery was super smooth.”</p>
+            <div class="review-author">
+              <span class="avatar">PS</span>
+              <div>
+                <strong>Partha Saha</strong>
+                <span>Verified Google Review</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal-up">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">“Great collection of Deltic electric scooters in North Dumdum. Very polite behaviour, clean two-floor showroom, and prompt after-sales service.”</p>
+            <div class="review-author">
+              <span class="avatar">TS</span>
+              <div>
+                <strong>Tanushree Sarkar</strong>
+                <span>Verified Google Review</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal-up">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">“My daily commute between Birati and Dumdum now costs almost nothing! Best EV two-wheeler dealer in the area with genuine parts support.”</p>
+            <div class="review-author">
+              <span class="avatar">AK</span>
+              <div>
+                <strong>Arindam Kundu</strong>
+                <span>Verified Google Review</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICE & FAQ -->
+    <section class="section section-light" id="service">
+      <div class="container">
+        <div class="service-faq-grid">
+          <div class="service-box reveal-up">
+            <span class="section-eyebrow">EV Service &amp; Care</span>
+            <h2 class="section-title">Authorised EV Sales &amp; Service Centre</h2>
+            <p class="section-desc">Keep your electric scooter performing like new with scheduled checkups, battery health diagnostics, and original Deltic spare parts.</p>
+            <ul class="service-checklist">
+              <li>✓ Battery &amp; BMS Health Checkup</li>
+              <li>✓ Controller, Motor &amp; Brake Inspection</li>
+              <li>✓ Genuine Deltic Chargers &amp; Spare Parts</li>
+              <li>✓ Accessible, Customer-Friendly Showroom</li>
+            </ul>
+            <a href="tel:+918981725058" class="btn btn-primary">Schedule Service: 089817 25058</a>
+          </div>
+
+          <div class="faq-box reveal-up">
+            <h3 class="faq-heading">Frequently Asked Questions</h3>
+            <div class="faq-list">
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="true">
+                  <span>Do all Deltic scooters require a driving license?</span>
+                  <span class="faq-icon">−</span>
+                </button>
+                <div class="faq-panel open">
+                  <p>No! Our low-speed city models (up to 25 km/h) do not require a driving license or RTO registration, making them ideal for students and family members. High-speed models are also available with full RTO support.</p>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span>How do I charge the electric scooter at home?</span>
+                  <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-panel">
+                  <p>Every Deltic scooter comes with a portable smart charger that plugs directly into a regular 5A/15A household 3-pin socket. A full charge typically takes 4–5 hours and auto-cuts off when full.</p>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span>What documents are needed for EV scooter EMI?</span>
+                  <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-panel">
+                  <p>You only need your Aadhaar Card, PAN Card, recent bank statement/passbook, and 2 passport-size photos for quick on-spot finance processing at our Birati showroom.</p>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span>What are the showroom timings?</span>
+                  <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-panel">
+                  <p>DELTIC PS Automobiles is open 7 days a week (Monday to Sunday) from 9:00 AM to 7:00 PM.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & LOCATION -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-eyebrow">Visit Our Showroom</span>
+          <h2 class="section-title">Get in Touch with DELTIC PS Automobiles</h2>
+          <p class="section-desc">Drop by for a free test ride or request an instant callback from our EV specialists.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-card reveal-up">
+            <div class="info-block">
+              <span class="info-label">📍 Showroom Address</span>
+              <p class="info-text">
+                No. 65/67/237, Madhusudan Banerjee Rd, opp. Avenue Computer Centre, Olai Chanditala, Paik Para, Birati, North Dumdum, West Bengal 700049
+              </p>
+              <a href="https://maps.app.goo.gl/y8a2jU91aHjWd6gR8" target="_blank" rel="noopener noreferrer" class="text-link">Get Directions on Google Maps →</a>
+            </div>
+
+            <div class="info-block">
+              <span class="info-label">📞 Phone &amp; WhatsApp</span>
+              <p class="info-text">
+                <a href="tel:+918981725058" class="phone-highlight">089817 25058</a>
+              </p>
+              <div class="contact-quick-btns">
+                <a href="tel:+918981725058" class="btn btn-primary btn-sm">Call Now</a>
+                <a href="https://wa.me/918981725058?text=Hello%20DELTIC%20PS%20Automobiles%2C%20I%20would%20like%20to%20enquire%20about%20Deltic%20EV%20scooters." target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">WhatsApp Us</a>
+              </div>
+            </div>
+
+            <div class="info-block">
+              <span class="info-label">🕒 Opening Hours</span>
+              <p class="info-text">Monday – Sunday: <strong>9:00 AM – 7:00 PM</strong></p>
+            </div>
+
+            <div class="map-embed-wrap">
+              <iframe
+                title="DELTIC PS Automobiles Location Map"
+                src="https://www.google.com/maps?q=DELTIC+PS+Automobiles,+Madhusudan+Banerjee+Rd,+Birati,+North+Dumdum,+West+Bengal+700049&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen>
+              </iframe>
+            </div>
+          </div>
+
+          <div class="contact-form-card reveal-up">
+            <h3>Request a Free Callback / Price Quote</h3>
+            <p class="form-sub">Fill in your details and our showroom team will call you back shortly.</p>
+            <form id="contactCallbackForm" novalidate>
+              <div class="form-group">
+                <label for="cbName">Full Name *</label>
+                <input type="text" id="cbName" name="name" placeholder="e.g. Subham Chatterjee" required />
+              </div>
+              <div class="form-group">
+                <label for="cbPhone">Mobile Number *</label>
+                <input type="tel" id="cbPhone" name="phone" placeholder="10-digit mobile number" pattern="[0-9+\s-]{10,15}" required />
+              </div>
+              <div class="form-group">
+                <label for="cbModel">Interested Model</label>
+                <select id="cbModel" name="model">
+                  <option value="Any Deltic EV Scooter">Help me choose the best model</option>
+                  <option value="Deltic ZGS (Crimson Red)">Deltic ZGS (Crimson Red)</option>
+                  <option value="Deltic ZGS (Metallic Silver)">Deltic ZGS (Metallic Silver)</option>
+                  <option value="Deltic Legion (Solar Yellow)">Deltic Legion (Solar Yellow)</option>
+                  <option value="Deltic Drixx (Ruby Red)">Deltic Drixx (Ruby Red)</option>
+                  <option value="Deltic Star (Graphite Grey)">Deltic Star (Graphite Grey)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="cbMessage">Message / Query (Optional)</label>
+                <textarea id="cbMessage" name="message" rows="3" placeholder="Ask about on-road price, EMI, or exchange offer..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full btn-lg">Send Enquiry</button>
+              <div class="form-status" id="cbFormStatus" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo.svg" alt="DELTIC PS Automobiles" width="220" height="44" class="footer-logo" />
+        <p>Authorised Deltic Electric Scooter Dealer (A Unit of Delta Auto Corp). EV Sales &amp; Service in Birati, North Dumdum, West Bengal.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#models">EV Scooters</a></li>
+          <li><a href="#savings">EMI &amp; Savings</a></li>
+          <li><a href="#gallery">Showroom Gallery</a></li>
+          <li><a href="#reviews">Customer Reviews</a></li>
+          <li><a href="#service">EV Service &amp; FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Showroom Contact</h4>
+        <p class="footer-contact">No. 65/67/237, Madhusudan Banerjee Rd, Birati, North Dumdum, West Bengal 700049</p>
+        <p class="footer-contact">Phone: <a href="tel:+918981725058">089817 25058</a></p>
+        <p class="footer-contact">Hours: Mon–Sun, 9 AM – 7 PM</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="currentYear"></span> DELTIC PS Automobiles. All rights reserved.</p>
+      <a href="#top" class="back-to-top">Back to Top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Quick-Action Bar -->
+  <div class="mobile-sticky-bar" aria-label="Quick Contact Actions">
+    <a href="tel:+918981725058" class="sticky-action">📞 Call</a>
+    <a href="https://wa.me/918981725058" target="_blank" rel="noopener noreferrer" class="sticky-action">💬 WhatsApp</a>
+    <button type="button" class="sticky-action sticky-action-primary open-test-ride-btn">⚡ Test Ride</button>
+  </div>
+
+  <!-- MODAL 1: Scooter Specs Modal -->
+  <div class="modal-backdrop" id="specsModal" hidden role="dialog" aria-modal="true" aria-labelledby="specsModalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" data-close-modal="specsModal" aria-label="Close specifications">&times;</button>
+      <div class="specs-modal-content" id="specsModalBody"></div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: Book Free Test Ride Modal -->
+  <div class="modal-backdrop" id="testRideModal" hidden role="dialog" aria-modal="true" aria-labelledby="testRideTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" data-close-modal="testRideModal" aria-label="Close booking form">&times;</button>
+      <h3 id="testRideTitle">Book Your Free EV Test Ride</h3>
+      <p class="modal-sub">Visit DELTIC PS Automobiles, Birati (9 AM – 7 PM) and experience the silent power of Deltic.</p>
+      <form id="testRideForm" novalidate>
+        <div class="form-group">
+          <label for="trName">Your Name *</label>
+          <input type="text" id="trName" required placeholder="Enter your full name" />
+        </div>
+        <div class="form-group">
+          <label for="trPhone">Mobile Number *</label>
+          <input type="tel" id="trPhone" required placeholder="10-digit mobile number" pattern="[0-9+\s-]{10,15}" />
+        </div>
+        <div class="form-group">
+          <label for="trModel">Preferred Scooter</label>
+          <select id="trModel">
+            <option value="Deltic ZGS (Crimson Red)">Deltic ZGS (Crimson Red)</option>
+            <option value="Deltic ZGS (Metallic Silver)">Deltic ZGS (Metallic Silver)</option>
+            <option value="Deltic Legion (Solar Yellow)">Deltic Legion (Solar Yellow)</option>
+            <option value="Deltic Drixx (Ruby Red)">Deltic Drixx (Ruby Red)</option>
+            <option value="Deltic Star (Graphite Grey)">Deltic Star (Graphite Grey)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="trDate">Preferred Date</label>
+          <input type="date" id="trDate" />
+        </div>
+        <button type="submit" class="btn btn-primary btn-full btn-lg">Confirm Test Ride</button>
+        <div class="form-status" id="trFormStatus" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL 3: Gallery Lightbox -->
+  <div class="modal-backdrop lightbox-backdrop" id="lightboxModal" hidden role="dialog" aria-modal="true" aria-label="Showroom Image Viewer">
+    <div class="lightbox-card">
+      <button type="button" class="modal-close lightbox-close" data-close-modal="lightboxModal" aria-label="Close image">&times;</button>
+      <img id="lightboxImg" src="" alt="" />
+      <p id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
